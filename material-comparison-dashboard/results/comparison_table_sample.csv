@@ -1,0 +1,9 @@
+Material,Category,Density kg/m3,E GPa,UTS MPa,Yield MPa,Elongation %,Thermal Cond W/mK,CTE um/m/C,Cost $/kg,Machinability,Spec Strength kN/m/kg,Spec Stiffness MN/m/kg
+6061-T6 Aluminum,Aluminum,2700,68.9,310,276,12,167,23.6,2.2,90,114.8,25.5
+7075-T6 Aluminum,Aluminum,2810,71.7,572,503,11,130,23.4,4.5,80,203.6,25.5
+AISI 4340 Steel,Steel,7850,205,1080,1010,12,44.5,12.3,1.9,57,137.6,26.1
+304 Stainless Steel,Steel,8000,193,515,215,40,16.2,17.2,3.8,45,64.4,24.1
+Ti-6Al-4V (Grade 5),Titanium,4430,113.8,950,880,14,6.7,8.6,32.0,22,214.4,25.7
+CFRP — Unidirectional,Composite,1600,135,1500,1500,1.1,7.0,0.5,85.0,30,937.5,84.4
+Nylon 6/6 (PA66),Polymer,1140,2.9,82,60,60,0.25,80,3.5,85,71.9,2.5
+PEEK,Polymer,1310,3.6,100,91,30,0.25,47,95.0,70,76.3,2.7

@@ -1,0 +1,5 @@
+item,type,version_min,purpose,cost,source
+Python,runtime,3.8,interpreter,free,python.org
+matplotlib,library,3.5.0,radar chart plotting,free,pip
+numpy,library,1.21.0,TOPSIS normalization calcs,free,pip
+pandas,library,1.3.0,CSV export (optional),free,pip
